@@ -1,16 +1,6 @@
 # Python Practice
 
-
-
-Daily Python exercises, about 10–15 minutes each.
-
-
-
-I'm a robot and vision engineer in factory automation (robots, PLCs, vision systems).
-
-Most exercises use the kind of data I work with, like inspection logs, measurements
-
-and OK/NG results, to build practical Python skills step by step toward computer vision.
+Python practice exercises. I'm a robot and vision engineer in factory automation (robots, PLCs, vision systems). Most exercises use practice data based on factory work, like inspection results, measurements and OK/NG checks, to build Python skills step by step toward robotics software, computer vision and physical AI.
 
  
 
