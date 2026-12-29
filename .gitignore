@@ -16,4 +16,6 @@ desktop.ini
 # Python virtual environments
 .venv/
 
+#Ignored personal Folders
 /shapes/
+/Robot Study - Shortcut.lnk
