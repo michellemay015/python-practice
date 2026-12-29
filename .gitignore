@@ -12,3 +12,8 @@ desktop.ini
 # Editor settings
 .vscode/
 .idea/
+
+# Python virtual environments
+.venv/
+
+/shapes/
